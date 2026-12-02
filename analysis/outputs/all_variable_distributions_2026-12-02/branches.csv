@@ -1,0 +1,716 @@
+cohort,variable,level,unit,values,finite,nonfinite,sentinel,underflow,overflow,files
+LLP matched export,runNumber,event,stored value,20000,20000,0,0,0,0,2
+LLP matched export,lumiBlock,event,stored value,20000,20000,0,0,0,0,2
+LLP matched export,eventNumber,event,stored value,20000,20000,0,0,0,0,2
+LLP matched export,BCID,event,stored value,20000,20000,0,0,0,0,2
+LLP matched export,llp_pdgid,truth,stored value,40000,40000,0,0,0,0,2
+LLP matched export,llp_barcode,truth,stored value,40000,40000,0,0,0,0,2
+LLP matched export,llp_pt,truth,GeV,40000,40000,0,0,0,0,2
+LLP matched export,llp_eta,truth,dimensionless,40000,40000,0,0,0,0,2
+LLP matched export,llp_phi,truth,rad,40000,40000,0,0,0,0,2
+LLP matched export,llp_m,truth,GeV,40000,40000,0,0,0,0,2
+LLP matched export,llp_beta,truth,dimensionless,40000,40000,0,0,0,0,2
+LLP matched export,llp_decay_x,truth,mm,40000,40000,0,0,14,13,2
+LLP matched export,llp_decay_y,truth,mm,40000,40000,0,0,13,26,2
+LLP matched export,llp_decay_z,truth,mm,40000,40000,0,0,175,179,2
+LLP matched export,llp_decay_r,truth,mm,40000,40000,0,0,0,604,2
+LLP matched export,llp_time_d,truth,ns,40000,40000,0,0,0,78,2
+LLP matched export,llp_n_daughters,truth,stored value,40000,40000,0,0,0,0,2
+LLP matched export,llp_daughter_parent,truth,stored value,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_pdgid,truth,stored value,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_pt,truth,GeV,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_eta,truth,dimensionless,120000,120000,0,0,1,2,2
+LLP matched export,llp_daughter_phi,truth,rad,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_px,truth,GeV,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_py,truth,GeV,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_pz,truth,GeV,120000,120000,0,0,0,0,2
+LLP matched export,llp_daughter_calo_eta,truth,dimensionless,120000,91587,0,28413,4,0,2
+LLP matched export,llp_daughter_calo_phi,truth,rad,120000,91587,0,28413,0,0,2
+LLP matched export,llp_daughter_calo_x,truth,mm,120000,91587,0,28413,0,0,2
+LLP matched export,llp_daughter_calo_y,truth,mm,120000,91587,0,28413,0,0,2
+LLP matched export,llp_daughter_calo_z,truth,mm,120000,91587,0,28413,0,0,2
+LLP matched export,jet_e,jet,GeV,214000,214000,0,0,0,0,2
+LLP matched export,jet_pt,jet,GeV,214000,214000,0,0,0,0,2
+LLP matched export,jet_eta,jet,dimensionless,214000,214000,0,0,0,0,2
+LLP matched export,jet_phi,jet,rad,214000,214000,0,0,0,0,2
+LLP matched export,jet_time_ATLAS,jet,ns,214000,214000,0,0,0,0,2
+LLP matched export,jet_time_e2,jet,ns,214000,214000,0,0,1,0,2
+LLP matched export,jet_time_res,jet,ns,214000,214000,0,0,0,0,2
+LLP matched export,jet_time_sigma,jet,ns,214000,214000,0,0,0,0,2
+LLP matched export,jet_time_spread_res,jet,ns,214000,159813,0,54187,1,0,2
+LLP matched export,jet_time_spread_res_bessel,jet,ns,214000,159814,0,54186,1,0,2
+LLP matched export,jet_time_spread,jet,ns,214000,214000,0,0,0,0,2
+LLP matched export,jet_time_ATLAS_chi2,jet,stored value,214000,159814,0,54186,0,0,2
+LLP matched export,jet_time_res_chi2,jet,stored value,214000,159814,0,54186,0,0,2
+LLP matched export,jet_time_e2_chi2,jet,stored value,214000,159814,0,54186,0,0,2
+LLP matched export,jet_var_e,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_spread_e,jet,ns,214000,159813,0,54187,18764,290,2
+LLP matched export,jet_spread_e_bessel,jet,ns,214000,159814,0,54186,13,135548,2
+LLP matched export,jet_var_res,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_spread_res,jet,ns,214000,159813,0,54187,1,0,2
+LLP matched export,jet_spread_res_bessel,jet,ns,214000,159814,0,54186,1,0,2
+LLP matched export,jet_time_true,jet,ns,214000,171273,0,42727,0,0,2
+LLP matched export,jet_time_true_ATLAS,jet,ns,214000,171273,0,42727,0,0,2
+LLP matched export,jet_time_d,jet,ns,214000,19425,0,194575,0,2,2
+LLP matched export,jet_match_dr,jet,stored value,214000,171653,0,42347,0,0,2
+LLP matched export,jet_truth_prod_r,jet,mm,214000,171653,0,42347,0,4,2
+LLP matched export,jet_truth_pt,jet,GeV,214000,214000,0,0,0,0,2
+LLP matched export,jet_truth_pdgid,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_truth_barcode,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_is_llp_matched,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_llp_idx,jet,stored value,214000,214000,0,0,194575,0,2
+LLP matched export,jet_llp_pdgid,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_llp_match_score,jet,dimensionless,214000,19425,0,194575,0,532,2
+LLP matched export,jet_llp_best_daughter_dr,jet,stored value,214000,19425,0,194575,0,0,2
+LLP matched export,jet_llp_n_cells,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_llp_n_aligned_cells,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_llp_n_clusters,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_llp_n_aligned_clusters,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_llp_pv_over_c,jet,stored value,214000,19425,0,194575,0,0,2
+LLP matched export,jet_llp_delta_atlas,jet,stored value,214000,19425,0,194575,0,0,2
+LLP matched export,jet_llp_delta_l_over_c_r2,jet,stored value,214000,19152,0,194848,0,0,2
+LLP matched export,jet_llp_delta_l_over_c_r25,jet,stored value,214000,19333,0,194667,0,0,2
+LLP matched export,jet_llp_delta_l_over_c_r3,jet,stored value,214000,19377,0,194623,0,0,2
+LLP matched export,jet_llp_delta_l_over_c_r35,jet,stored value,214000,19385,0,194615,0,0,2
+LLP matched export,jet_llp_time_penalty,jet,stored value,214000,19425,0,194575,0,0,2
+LLP matched export,jet_n_clusters,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_chi2ndf_SM,jet,stored value,214000,192611,0,21389,0,0,2
+LLP matched export,jet_chi2ndf_BIB,jet,stored value,214000,192611,0,21389,0,0,2
+LLP matched export,jet_BIB_direction,jet,stored value,214000,214000,0,0,0,0,2
+LLP matched export,jet_BIB_score,jet,dimensionless,214000,192611,0,21389,0,0,2
+LLP matched export,jet_TileEnergyFrac,jet,dimensionless,214000,214000,0,0,0,0,2
+LLP matched export,cluster_e,cluster,GeV,865698,865698,0,0,0,0,2
+LLP matched export,cluster_pt,cluster,GeV,865698,865698,0,0,0,0,2
+LLP matched export,cluster_eta,cluster,dimensionless,865698,865698,0,0,0,0,2
+LLP matched export,cluster_phi,cluster,rad,865698,865698,0,0,0,0,2
+LLP matched export,cluster_time_ATLAS,cluster,ns,865698,865698,0,0,1,0,2
+LLP matched export,cluster_time_e2,cluster,ns,865698,865698,0,0,2,0,2
+LLP matched export,cluster_time_res,cluster,ns,865698,865698,0,0,2,0,2
+LLP matched export,cluster_time_sigma,cluster,ns,865698,865698,0,0,0,0,2
+LLP matched export,cluster_var_e,cluster,stored value,865698,865698,0,0,0,0,2
+LLP matched export,cluster_spread_e,cluster,ns,865698,865698,0,0,0,58015,2
+LLP matched export,cluster_spread_e_bessel,cluster,ns,865698,865698,0,0,0,38039,2
+LLP matched export,cluster_var_res,cluster,stored value,865698,865698,0,0,0,0,2
+LLP matched export,cluster_spread_res,cluster,ns,865698,865698,0,0,0,60182,2
+LLP matched export,cluster_spread_res_bessel,cluster,ns,865698,865698,0,0,0,41180,2
+LLP matched export,cluster_time_ATLAS_chi2,cluster,stored value,865698,865698,0,0,0,0,2
+LLP matched export,cluster_time_res_chi2,cluster,stored value,865698,865698,0,0,0,0,2
+LLP matched export,cluster_n_cells,cluster,stored value,865698,865698,0,0,0,0,2
+LLP matched export,cell_x,cell,mm,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_y,cell,mm,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_z,cell,mm,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_e,cell,GeV,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_pt,cell,GeV,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_eta,cell,dimensionless,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_phi,cell,rad,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_time,cell,ns,10754503,10754503,0,0,333,288,2
+LLP matched export,cell_time_sigma,cell,ns,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_detreg,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_samreg,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_samlay,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_quality,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_dEta_jet,cell,dimensionless,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_dPhi_jet,cell,rad,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_dR_jet,cell,dimensionless,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_truth_dr,cell,stored value,10754503,9871670,0,882833,0,0,2
+LLP matched export,cell_noise,cell,GeV,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_significance,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_geo_weight,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_deta,cell,dimensionless,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_dphi,cell,rad,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_dr,cell,dimensionless,10754503,10754503,0,0,0,7733787,2
+LLP matched export,cell_dz,cell,mm,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_volume,cell,stored value,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_r,cell,mm,10754503,10754503,0,0,0,0,2
+LLP matched export,cell_gain,cell,stored value,10754503,10754503,0,0,142961,0,2
+LLP inclusive,runNumber,event,stored value,210000,210000,0,0,0,0,20
+LLP inclusive,lumiBlock,event,stored value,210000,210000,0,0,0,0,20
+LLP inclusive,eventNumber,event,stored value,210000,210000,0,0,0,0,20
+LLP inclusive,BCID,event,stored value,210000,210000,0,0,0,0,20
+LLP inclusive,jet_e,jet,GeV,3859577,3859577,0,0,0,0,20
+LLP inclusive,jet_pt,jet,GeV,3859577,3859577,0,0,0,0,20
+LLP inclusive,jet_eta,jet,dimensionless,3859577,3859577,0,0,0,0,20
+LLP inclusive,jet_phi,jet,rad,3859577,3859577,0,0,0,0,20
+LLP inclusive,jet_time_ATLAS,jet,ns,3859577,3859577,0,0,1,17,20
+LLP inclusive,jet_time_e2,jet,ns,3859577,2479904,0,1379673,0,2,20
+LLP inclusive,jet_time_res,jet,ns,3859577,2479904,0,1379673,0,2,20
+LLP inclusive,jet_time_sigma,jet,ns,3859577,2479904,0,1379673,0,0,20
+LLP inclusive,jet_time_spread_res,jet,ns,3859577,1873218,0,1986359,0,0,20
+LLP inclusive,jet_time_spread_res_bessel,jet,ns,3859577,1873222,0,1986355,0,0,20
+LLP inclusive,jet_time_spread,jet,ns,3859577,2479904,0,1379673,0,2,20
+LLP inclusive,jet_time_ATLAS_chi2,jet,stored value,3859577,1873222,0,1986355,0,0,20
+LLP inclusive,jet_time_res_chi2,jet,stored value,3859577,1873222,0,1986355,0,0,20
+LLP inclusive,jet_time_e2_chi2,jet,stored value,3859577,1873222,0,1986355,0,0,20
+LLP inclusive,jet_var_e,jet,stored value,3859577,2479904,0,1379673,0,0,20
+LLP inclusive,jet_spread_e,jet,ns,3859577,1873219,0,1986358,88410,1027,20
+LLP inclusive,jet_spread_e_bessel,jet,ns,3859577,1873221,0,1986356,72,1449188,20
+LLP inclusive,jet_var_res,jet,stored value,3859577,2479904,0,1379673,0,0,20
+LLP inclusive,jet_spread_res,jet,ns,3859577,1873218,0,1986359,0,0,20
+LLP inclusive,jet_spread_res_bessel,jet,ns,3859577,1873222,0,1986355,0,0,20
+LLP inclusive,jet_n_clusters,jet,stored value,3859577,3859577,0,0,0,0,20
+LLP inclusive,jet_chi2ndf_SM,jet,stored value,3859577,2219255,0,1640322,0,0,20
+LLP inclusive,jet_chi2ndf_BIB,jet,stored value,3859577,2219255,0,1640322,0,0,20
+LLP inclusive,jet_BIB_direction,jet,stored value,3859577,3859577,0,0,0,0,20
+LLP inclusive,jet_BIB_score,jet,dimensionless,3859577,2219250,0,1640327,0,0,20
+LLP inclusive,jet_TileEnergyFrac,jet,dimensionless,3859577,2479904,0,1379673,0,0,20
+LLP inclusive,cluster_e,cluster,GeV,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_pt,cluster,GeV,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_eta,cluster,dimensionless,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_phi,cluster,rad,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_time_ATLAS,cluster,ns,10481505,10481505,0,0,0,5,20
+LLP inclusive,cluster_time_e2,cluster,ns,10481505,10481505,0,0,0,5,20
+LLP inclusive,cluster_time_res,cluster,ns,10481505,10481505,0,0,0,4,20
+LLP inclusive,cluster_time_sigma,cluster,ns,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_var_e,cluster,stored value,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_spread_e,cluster,ns,10481505,10481505,0,0,0,139151,20
+LLP inclusive,cluster_spread_e_bessel,cluster,ns,10481505,10481505,0,0,0,67943,20
+LLP inclusive,cluster_var_res,cluster,stored value,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_spread_res,cluster,ns,10481505,10481505,0,0,0,149694,20
+LLP inclusive,cluster_spread_res_bessel,cluster,ns,10481505,10481505,0,0,0,78351,20
+LLP inclusive,cluster_time_ATLAS_chi2,cluster,stored value,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_time_res_chi2,cluster,stored value,10481505,10481505,0,0,0,0,20
+LLP inclusive,cluster_n_cells,cluster,stored value,10481505,10481505,0,0,0,0,20
+LLP inclusive,cell_x,cell,mm,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_y,cell,mm,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_z,cell,mm,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_e,cell,GeV,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_pt,cell,GeV,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_eta,cell,dimensionless,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_phi,cell,rad,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_time,cell,ns,141938039,141938039,0,0,204,171,20
+LLP inclusive,cell_time_sigma,cell,ns,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_detreg,cell,stored value,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_samreg,cell,stored value,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_samlay,cell,stored value,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_quality,cell,stored value,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_dEta_jet,cell,dimensionless,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_dPhi_jet,cell,rad,141938039,141938039,0,0,0,0,20
+LLP inclusive,cell_dR_jet,cell,dimensionless,141938039,141938039,0,0,0,0,20
+Unpaired,runNumber,event,stored value,154353,154353,0,0,0,0,291
+Unpaired,lumiBlock,event,stored value,154353,154353,0,0,0,0,291
+Unpaired,eventNumber,event,stored value,154353,154353,0,0,0,0,291
+Unpaired,BCID,event,stored value,154353,154353,0,0,0,0,291
+Unpaired,jet_e,jet,GeV,504949,504949,0,0,0,172,291
+Unpaired,jet_pt,jet,GeV,504949,504949,0,0,0,18,291
+Unpaired,jet_eta,jet,dimensionless,504949,504949,0,0,0,0,291
+Unpaired,jet_phi,jet,rad,504949,504949,0,0,0,0,291
+Unpaired,jet_time_ATLAS,jet,ns,504949,504949,0,0,1,0,291
+Unpaired,jet_time_e2,jet,ns,504949,504949,0,0,1,1,291
+Unpaired,jet_time_res,jet,ns,504949,504949,0,0,1,2,291
+Unpaired,jet_time_sigma,jet,ns,504949,504949,0,0,0,0,291
+Unpaired,jet_time_spread_res,jet,ns,504949,232911,0,272038,0,1,291
+Unpaired,jet_time_spread_res_bessel,jet,ns,504949,232911,0,272038,0,1,291
+Unpaired,jet_time_spread,jet,ns,504949,504949,0,0,0,91,291
+Unpaired,jet_time_ATLAS_chi2,jet,stored value,504949,232911,0,272038,0,0,291
+Unpaired,jet_time_res_chi2,jet,stored value,504949,232911,0,272038,0,0,291
+Unpaired,jet_time_e2_chi2,jet,stored value,504949,232911,0,272038,0,0,291
+Unpaired,jet_var_e,jet,stored value,504949,504949,0,0,0,0,291
+Unpaired,jet_spread_e,jet,ns,504949,232911,0,272038,9900,69,291
+Unpaired,jet_spread_e_bessel,jet,ns,504949,232911,0,272038,6,147608,291
+Unpaired,jet_var_res,jet,stored value,504949,504949,0,0,0,0,291
+Unpaired,jet_spread_res,jet,ns,504949,232911,0,272038,0,1,291
+Unpaired,jet_spread_res_bessel,jet,ns,504949,232911,0,272038,0,1,291
+Unpaired,jet_n_clusters,jet,stored value,504949,504949,0,0,0,0,291
+Unpaired,jet_chi2ndf_SM,jet,stored value,504949,368139,0,136810,0,0,291
+Unpaired,jet_chi2ndf_BIB,jet,stored value,504949,368139,0,136810,0,0,291
+Unpaired,jet_BIB_direction,jet,stored value,504949,504949,0,0,0,0,291
+Unpaired,jet_BIB_score,jet,dimensionless,504949,368139,0,136810,0,0,291
+Unpaired,jet_TileEnergyFrac,jet,dimensionless,504949,504949,0,0,0,0,291
+Unpaired,jet_chi2ndf_SM0,jet,stored value,504949,368139,0,136810,0,0,291
+Unpaired,jet_chi2ndf_BIB0_pos,jet,stored value,504949,368139,0,136810,0,0,291
+Unpaired,jet_chi2ndf_BIB0_neg,jet,stored value,504949,368139,0,136810,0,0,291
+Unpaired,jet_BIB0_direction,jet,stored value,504949,504949,0,0,0,0,291
+Unpaired,jet_BIB0_score,jet,dimensionless,504949,368139,0,136810,0,0,291
+Unpaired,jet_tbar,jet,ns,504949,368139,0,136810,1,2,291
+Unpaired,jet_tbar_sigma,jet,ns,504949,368139,0,136810,0,0,291
+Unpaired,jet_uclus_BIB_score,jet,dimensionless,504949,379109,0,125840,0,0,291
+Unpaired,jet_uclus_chi2ndf_SM,jet,stored value,504949,379109,0,125840,0,0,291
+Unpaired,jet_uclus_chi2ndf_BIB,jet,stored value,504949,379109,0,125840,0,0,291
+Unpaired,cluster_e,cluster,GeV,973161,973161,0,0,0,5,291
+Unpaired,cluster_pt,cluster,GeV,973161,973161,0,0,0,0,291
+Unpaired,cluster_eta,cluster,dimensionless,973161,973161,0,0,0,0,291
+Unpaired,cluster_phi,cluster,rad,973161,973161,0,0,0,0,291
+Unpaired,cluster_time_ATLAS,cluster,ns,973161,973161,0,0,42,76,291
+Unpaired,cluster_time_e2,cluster,ns,973161,973161,0,0,63,97,291
+Unpaired,cluster_time_res,cluster,ns,973161,973161,0,0,52,99,291
+Unpaired,cluster_time_sigma,cluster,ns,973161,973161,0,0,0,0,291
+Unpaired,cluster_var_e,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired,cluster_spread_e,cluster,ns,973161,973161,0,0,0,32970,291
+Unpaired,cluster_spread_e_bessel,cluster,ns,973161,973161,0,0,0,19421,291
+Unpaired,cluster_var_res,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired,cluster_spread_res,cluster,ns,973161,973161,0,0,0,36187,291
+Unpaired,cluster_spread_res_bessel,cluster,ns,973161,973161,0,0,0,24185,291
+Unpaired,cluster_time_ATLAS_chi2,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired,cluster_time_res_chi2,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired,cluster_n_cells,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired,cluster_uclus_idx,cluster,stored value,973161,973161,0,0,21,0,291
+Unpaired,cluster_uclus_BIB_score,cluster,dimensionless,973161,716142,0,257019,0,0,291
+Unpaired,cell_x,cell,mm,4905068,4905068,0,0,0,0,291
+Unpaired,cell_y,cell,mm,4905068,4905068,0,0,0,0,291
+Unpaired,cell_z,cell,mm,4905068,4905068,0,0,0,0,291
+Unpaired,cell_e,cell,GeV,4905068,4905068,0,0,0,0,291
+Unpaired,cell_pt,cell,GeV,4905068,4905068,0,0,0,0,291
+Unpaired,cell_eta,cell,dimensionless,4905068,4905068,0,0,0,0,291
+Unpaired,cell_phi,cell,rad,4905068,4905068,0,0,0,0,291
+Unpaired,cell_time,cell,ns,4905068,4905068,0,0,3254,3596,291
+Unpaired,cell_time_sigma,cell,ns,4905068,4905068,0,0,0,0,291
+Unpaired,cell_detreg,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired,cell_samreg,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired,cell_samlay,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired,cell_quality,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired,cell_dEta_jet,cell,dimensionless,4905068,4905068,0,0,0,0,291
+Unpaired,cell_dPhi_jet,cell,rad,4905068,4905068,0,0,0,0,291
+Unpaired,cell_dR_jet,cell,dimensionless,4905068,4905068,0,0,0,0,291
+Unpaired,uclus_e,unsplit_cluster,GeV,35811722,35811722,0,0,0,185,291
+Unpaired,uclus_pt,unsplit_cluster,GeV,35811722,35811722,0,0,0,27,291
+Unpaired,uclus_eta,unsplit_cluster,dimensionless,35811722,35811722,0,0,0,0,291
+Unpaired,uclus_phi,unsplit_cluster,rad,35811722,35811722,0,0,0,0,291
+Unpaired,uclus_n_cells,unsplit_cluster,stored value,35811722,35811722,0,0,0,0,291
+Unpaired,uclus_chi2ndf_SM,unsplit_cluster,stored value,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_chi2ndf_BIB,unsplit_cluster,stored value,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_BIB_direction,unsplit_cluster,stored value,35811722,35811722,0,0,0,0,291
+Unpaired,uclus_BIB_score,unsplit_cluster,dimensionless,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_chi2ndf_SM0,unsplit_cluster,stored value,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_chi2ndf_BIB0_pos,unsplit_cluster,stored value,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_chi2ndf_BIB0_neg,unsplit_cluster,stored value,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_BIB0_direction,unsplit_cluster,stored value,35811722,35811722,0,0,0,0,291
+Unpaired,uclus_BIB0_score,unsplit_cluster,dimensionless,35811722,899961,0,34911761,0,0,291
+Unpaired,uclus_tbar,unsplit_cluster,ns,35811722,899961,0,34911761,0,3,291
+Unpaired,uclus_tbar_sigma,unsplit_cluster,ns,35811722,899961,0,34911761,0,0,291
+Unpaired legacy,runNumber,event,stored value,154353,154353,0,0,0,0,291
+Unpaired legacy,lumiBlock,event,stored value,154353,154353,0,0,0,0,291
+Unpaired legacy,eventNumber,event,stored value,154353,154353,0,0,0,0,291
+Unpaired legacy,BCID,event,stored value,154353,154353,0,0,0,0,291
+Unpaired legacy,jet_e,jet,GeV,1320208,1320208,0,0,0,186,291
+Unpaired legacy,jet_pt,jet,GeV,1320208,1320208,0,0,0,18,291
+Unpaired legacy,jet_eta,jet,dimensionless,1320208,1320208,0,0,0,0,291
+Unpaired legacy,jet_phi,jet,rad,1320208,1320208,0,0,0,0,291
+Unpaired legacy,jet_time_ATLAS,jet,ns,1320208,1320208,0,0,202,0,291
+Unpaired legacy,jet_time_e2,jet,ns,1320208,504949,0,815259,1,1,291
+Unpaired legacy,jet_time_res,jet,ns,1320208,504949,0,815259,1,2,291
+Unpaired legacy,jet_time_sigma,jet,ns,1320208,504949,0,815259,0,0,291
+Unpaired legacy,jet_time_spread_res,jet,ns,1320208,232911,0,1087297,0,1,291
+Unpaired legacy,jet_time_spread_res_bessel,jet,ns,1320208,232911,0,1087297,0,1,291
+Unpaired legacy,jet_time_spread,jet,ns,1320208,504949,0,815259,0,91,291
+Unpaired legacy,jet_time_ATLAS_chi2,jet,stored value,1320208,232911,0,1087297,0,0,291
+Unpaired legacy,jet_time_res_chi2,jet,stored value,1320208,232911,0,1087297,0,0,291
+Unpaired legacy,jet_time_e2_chi2,jet,stored value,1320208,232911,0,1087297,0,0,291
+Unpaired legacy,jet_var_e,jet,stored value,1320208,504949,0,815259,0,0,291
+Unpaired legacy,jet_spread_e,jet,ns,1320208,232911,0,1087297,9900,69,291
+Unpaired legacy,jet_spread_e_bessel,jet,ns,1320208,232911,0,1087297,6,147608,291
+Unpaired legacy,jet_var_res,jet,stored value,1320208,504949,0,815259,0,0,291
+Unpaired legacy,jet_spread_res,jet,ns,1320208,232911,0,1087297,0,1,291
+Unpaired legacy,jet_spread_res_bessel,jet,ns,1320208,232911,0,1087297,0,1,291
+Unpaired legacy,jet_n_clusters,jet,stored value,1320208,1320208,0,0,0,0,291
+Unpaired legacy,jet_chi2ndf_SM,jet,stored value,1320208,368139,0,952069,0,0,291
+Unpaired legacy,jet_chi2ndf_BIB,jet,stored value,1320208,368139,0,952069,0,0,291
+Unpaired legacy,jet_BIB_direction,jet,stored value,1320208,1320208,0,0,0,0,291
+Unpaired legacy,jet_BIB_score,jet,dimensionless,1320208,368139,0,952069,0,0,291
+Unpaired legacy,jet_TileEnergyFrac,jet,dimensionless,1320208,504949,0,815259,0,0,291
+Unpaired legacy,cluster_e,cluster,GeV,973161,973161,0,0,0,5,291
+Unpaired legacy,cluster_pt,cluster,GeV,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_eta,cluster,dimensionless,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_phi,cluster,rad,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_time_ATLAS,cluster,ns,973161,973161,0,0,42,76,291
+Unpaired legacy,cluster_time_e2,cluster,ns,973161,973161,0,0,63,97,291
+Unpaired legacy,cluster_time_res,cluster,ns,973161,973161,0,0,52,99,291
+Unpaired legacy,cluster_time_sigma,cluster,ns,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_var_e,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_spread_e,cluster,ns,973161,973161,0,0,0,32970,291
+Unpaired legacy,cluster_spread_e_bessel,cluster,ns,973161,973161,0,0,0,19421,291
+Unpaired legacy,cluster_var_res,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_spread_res,cluster,ns,973161,973161,0,0,0,36187,291
+Unpaired legacy,cluster_spread_res_bessel,cluster,ns,973161,973161,0,0,0,24185,291
+Unpaired legacy,cluster_time_ATLAS_chi2,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_time_res_chi2,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired legacy,cluster_n_cells,cluster,stored value,973161,973161,0,0,0,0,291
+Unpaired legacy,cell_x,cell,mm,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_y,cell,mm,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_z,cell,mm,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_e,cell,GeV,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_pt,cell,GeV,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_eta,cell,dimensionless,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_phi,cell,rad,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_time,cell,ns,4905068,4905068,0,0,3254,3596,291
+Unpaired legacy,cell_time_sigma,cell,ns,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_detreg,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_samreg,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_samlay,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_quality,cell,stored value,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_dEta_jet,cell,dimensionless,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_dPhi_jet,cell,rad,4905068,4905068,0,0,0,0,291
+Unpaired legacy,cell_dR_jet,cell,dimensionless,4905068,4905068,0,0,0,0,291
+Unpaired sidecars,runNumber,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,lumiBlockNumber,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,eventNumber,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,BCID,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,nPrimaryVertices,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedCut,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigUnpairedIso,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigUnpairedIsoAny,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigUnpairedNonIso,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigUnpairedB1,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigUnpairedB2,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigEmpty,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,passedTrigFirstEmpty,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,event_passEventClean_LooseBad,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,event_passEventClean_TightBad,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,event_passEventClean_LooseBadLLP,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,event_passBadBatman,event,stored value,11391232,11391232,0,0,0,0,100
+Unpaired sidecars,jet_passLooseBad,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,jet_passTightBad,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,jet_passLooseBadLLP,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,jet_passCustomClean,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,jet_time,sidecar_jet,ns,28420805,28420805,0,0,1075,45,100
+Unpaired sidecars,jet_pt,sidecar_jet,GeV,28420805,28420805,0,0,0,1656,100
+Unpaired sidecars,jet_pt_emscale,sidecar_jet,stored value,28420805,28420805,0,0,0,1605,100
+Unpaired sidecars,jet_pt_constitscale,sidecar_jet,stored value,28420805,28420805,0,0,0,1605,100
+Unpaired sidecars,jet_pt_pileup,sidecar_jet,stored value,28420805,28420805,0,0,0,1606,100
+Unpaired sidecars,jet_pt_etajes,sidecar_jet,stored value,28420805,28420805,0,0,0,1656,100
+Unpaired sidecars,jet_eta,sidecar_jet,dimensionless,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,jet_phi,sidecar_jet,rad,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,jet_m,sidecar_jet,stored value,28420805,28420805,0,0,0,53,100
+Unpaired sidecars,fracSamplingMax,sidecar_jet,stored value,28420805,28420805,0,0,0,5691,100
+Unpaired sidecars,NegativeE,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,EMFrac,sidecar_jet,stored value,28420805,28420805,0,0,2145,4823,100
+Unpaired sidecars,AverageLArQF,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,HECFrac,sidecar_jet,stored value,28420805,28420805,0,0,2584,738,100
+Unpaired sidecars,HECQuality,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,LArBadHVEnergyFrac,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,LArQuality,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,LeadingClusterCenterLambda,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,LeadingClusterPt,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,LeadingClusterSecondLambda,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,LeadingClusterSecondR,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,PSFrac,sidecar_jet,stored value,28420805,28420805,0,0,241,29,100
+Unpaired sidecars,Width,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,WidthPhi,sidecar_jet,stored value,28420805,28420805,0,0,0,0,100
+Unpaired sidecars,MuonSegments_x_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_y_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_z_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_px_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_py_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_pz_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_t0_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_t0error_NOSYS,muon,stored value,13485514,13485508,6,0,0,0,100
+Unpaired sidecars,MuonSegments_chiSquared_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_numberDoF_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_clusterTime_NOSYS,muon,stored value,13485514,13485514,0,0,12860248,0,100
+Unpaired sidecars,MuonSegments_clusterTimeError_NOSYS,muon,stored value,13485514,13485514,0,0,12860248,0,100
+Unpaired sidecars,MuonSegments_clusterTimeValid_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_technology_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_chamberIndex_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,MuonSegments_nPrecisionHits_NOSYS,muon,stored value,13485514,13485514,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_x_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_y_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_z_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_px_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_py_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_pz_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_t0_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_t0error_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_chiSquared_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_numberDoF_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_clusterTime_NOSYS,muon,stored value,25187141,25187141,0,0,25187141,0,100
+Unpaired sidecars,NCB_MuonSegments_clusterTimeError_NOSYS,muon,stored value,25187141,25187141,0,0,25187141,0,100
+Unpaired sidecars,NCB_MuonSegments_clusterTimeValid_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_technology_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_chamberIndex_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,NCB_MuonSegments_nPrecisionHits_NOSYS,muon,stored value,25187141,25187141,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_x_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_y_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_z_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_px_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_py_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_pz_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_t0_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_t0error_NOSYS,muon,stored value,322307453,322307148,305,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_chiSquared_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_numberDoF_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_clusterTime_NOSYS,muon,stored value,322307453,322307453,0,0,317701204,0,100
+Unpaired sidecars,UnAssocMuonSegments_clusterTimeError_NOSYS,muon,stored value,322307453,322307453,0,0,317701204,0,100
+Unpaired sidecars,UnAssocMuonSegments_clusterTimeValid_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_technology_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_chamberIndex_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+Unpaired sidecars,UnAssocMuonSegments_nPrecisionHits_NOSYS,muon,stored value,322307453,322307453,0,0,0,0,100
+CosmicMuons,runNumber,event,stored value,84599,84599,0,0,0,0,43
+CosmicMuons,lumiBlock,event,stored value,84599,84599,0,0,0,0,43
+CosmicMuons,eventNumber,event,stored value,84599,84599,0,0,0,0,43
+CosmicMuons,BCID,event,stored value,84599,84599,0,0,0,0,43
+CosmicMuons,jet_e,jet,GeV,1416,1416,0,0,0,0,43
+CosmicMuons,jet_pt,jet,GeV,1416,1416,0,0,0,0,43
+CosmicMuons,jet_eta,jet,dimensionless,1416,1416,0,0,0,0,43
+CosmicMuons,jet_phi,jet,rad,1416,1416,0,0,0,0,43
+CosmicMuons,jet_time_ATLAS,jet,ns,1416,1416,0,0,0,0,43
+CosmicMuons,jet_time_e2,jet,ns,1416,1416,0,0,0,0,43
+CosmicMuons,jet_time_res,jet,ns,1416,1416,0,0,0,0,43
+CosmicMuons,jet_time_sigma,jet,ns,1416,1416,0,0,0,0,43
+CosmicMuons,jet_time_spread_res,jet,ns,1416,258,0,1158,0,0,43
+CosmicMuons,jet_time_spread_res_bessel,jet,ns,1416,258,0,1158,0,0,43
+CosmicMuons,jet_time_spread,jet,ns,1416,1416,0,0,0,0,43
+CosmicMuons,jet_time_ATLAS_chi2,jet,stored value,1416,258,0,1158,0,0,43
+CosmicMuons,jet_time_res_chi2,jet,stored value,1416,258,0,1158,0,0,43
+CosmicMuons,jet_time_e2_chi2,jet,stored value,1416,258,0,1158,0,0,43
+CosmicMuons,jet_var_e,jet,stored value,1416,1416,0,0,0,0,43
+CosmicMuons,jet_spread_e,jet,ns,1416,258,0,1158,111,0,43
+CosmicMuons,jet_spread_e_bessel,jet,ns,1416,258,0,1158,2,179,43
+CosmicMuons,jet_var_res,jet,stored value,1416,1416,0,0,0,0,43
+CosmicMuons,jet_spread_res,jet,ns,1416,258,0,1158,0,0,43
+CosmicMuons,jet_spread_res_bessel,jet,ns,1416,258,0,1158,0,0,43
+CosmicMuons,jet_n_clusters,jet,stored value,1416,1416,0,0,0,0,43
+CosmicMuons,jet_TileEnergyFrac,jet,dimensionless,1416,1416,0,0,0,0,43
+CosmicMuons,jet_chi2ndf_SM,jet,stored value,1416,1036,0,380,0,0,43
+CosmicMuons,jet_chi2ndf_BIB,jet,stored value,1416,1036,0,380,0,0,43
+CosmicMuons,jet_BIB_direction,jet,stored value,1416,1416,0,0,0,0,43
+CosmicMuons,jet_BIB_score,jet,dimensionless,1416,1036,0,380,0,0,43
+CosmicMuons,jet_chi2ndf_SM0,jet,stored value,1416,1036,0,380,0,0,43
+CosmicMuons,jet_chi2ndf_BIB0_pos,jet,stored value,1416,1036,0,380,0,0,43
+CosmicMuons,jet_chi2ndf_BIB0_neg,jet,stored value,1416,1036,0,380,0,0,43
+CosmicMuons,jet_BIB0_direction,jet,stored value,1416,1416,0,0,0,0,43
+CosmicMuons,jet_BIB0_score,jet,dimensionless,1416,1036,0,380,0,0,43
+CosmicMuons,jet_tbar,jet,ns,1416,1036,0,380,0,0,43
+CosmicMuons,jet_tbar_sigma,jet,ns,1416,1036,0,380,0,0,43
+CosmicMuons,jet_cosmic_score,jet,dimensionless,1416,795,0,621,0,0,43
+CosmicMuons,jet_cosmic_chi2ndf_coll,jet,stored value,1416,795,0,621,0,0,43
+CosmicMuons,jet_cosmic_chi2ndf_down,jet,stored value,1416,795,0,621,0,0,43
+CosmicMuons,jet_cosmic_chi2ndf_up,jet,stored value,1416,795,0,621,0,0,43
+CosmicMuons,jet_cosmic_n_cells,jet,stored value,1416,1416,0,0,0,0,43
+CosmicMuons,jet_uclus_BIB_score,jet,dimensionless,1416,1147,0,269,0,0,43
+CosmicMuons,jet_uclus_chi2ndf_SM,jet,stored value,1416,1147,0,269,0,0,43
+CosmicMuons,jet_uclus_chi2ndf_BIB,jet,stored value,1416,1147,0,269,0,0,43
+CosmicMuons,cluster_e,cluster,GeV,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_pt,cluster,GeV,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_eta,cluster,dimensionless,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_phi,cluster,rad,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_time_ATLAS,cluster,ns,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_time_e2,cluster,ns,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_time_res,cluster,ns,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_time_sigma,cluster,ns,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_var_e,cluster,stored value,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_spread_e,cluster,ns,1696,1696,0,0,0,9,43
+CosmicMuons,cluster_spread_e_bessel,cluster,ns,1696,1696,0,0,0,4,43
+CosmicMuons,cluster_var_res,cluster,stored value,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_spread_res,cluster,ns,1696,1696,0,0,0,10,43
+CosmicMuons,cluster_spread_res_bessel,cluster,ns,1696,1696,0,0,0,7,43
+CosmicMuons,cluster_time_ATLAS_chi2,cluster,stored value,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_time_res_chi2,cluster,stored value,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_n_cells,cluster,stored value,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_uclus_idx,cluster,stored value,1696,1696,0,0,0,0,43
+CosmicMuons,cluster_uclus_BIB_score,cluster,dimensionless,1696,1380,0,316,0,0,43
+CosmicMuons,cell_x,cell,mm,7301,7301,0,0,0,0,43
+CosmicMuons,cell_y,cell,mm,7301,7301,0,0,0,0,43
+CosmicMuons,cell_z,cell,mm,7301,7301,0,0,0,0,43
+CosmicMuons,cell_e,cell,GeV,7301,7301,0,0,0,0,43
+CosmicMuons,cell_pt,cell,GeV,7301,7301,0,0,0,0,43
+CosmicMuons,cell_eta,cell,dimensionless,7301,7301,0,0,0,0,43
+CosmicMuons,cell_phi,cell,rad,7301,7301,0,0,0,0,43
+CosmicMuons,cell_time,cell,ns,7301,7301,0,0,0,0,43
+CosmicMuons,cell_time_sigma,cell,ns,7301,7301,0,0,0,0,43
+CosmicMuons,cell_detreg,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_samreg,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_samlay,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_quality,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_dEta_jet,cell,dimensionless,7301,7301,0,0,0,0,43
+CosmicMuons,cell_dPhi_jet,cell,rad,7301,7301,0,0,0,0,43
+CosmicMuons,cell_dR_jet,cell,dimensionless,7301,7301,0,0,0,0,43
+CosmicMuons,cell_noise,cell,GeV,7301,7301,0,0,0,0,43
+CosmicMuons,cell_significance,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_geo_weight,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_deta,cell,dimensionless,7301,7301,0,0,0,0,43
+CosmicMuons,cell_dphi,cell,rad,7301,7301,0,0,0,0,43
+CosmicMuons,cell_dr,cell,dimensionless,7301,7301,0,0,0,7214,43
+CosmicMuons,cell_dz,cell,mm,7301,7301,0,0,0,0,43
+CosmicMuons,cell_volume,cell,stored value,7301,7301,0,0,0,0,43
+CosmicMuons,cell_r,cell,mm,7301,7301,0,0,0,0,43
+CosmicMuons,cell_gain,cell,stored value,7301,7301,0,0,4,0,43
+CosmicMuons,uclus_e,unsplit_cluster,GeV,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_pt,unsplit_cluster,GeV,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_eta,unsplit_cluster,dimensionless,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_phi,unsplit_cluster,rad,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_n_cells,unsplit_cluster,stored value,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_chi2ndf_SM,unsplit_cluster,stored value,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_chi2ndf_BIB,unsplit_cluster,stored value,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_BIB_direction,unsplit_cluster,stored value,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_BIB_score,unsplit_cluster,dimensionless,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_chi2ndf_SM0,unsplit_cluster,stored value,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_chi2ndf_BIB0_pos,unsplit_cluster,stored value,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_chi2ndf_BIB0_neg,unsplit_cluster,stored value,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_BIB0_direction,unsplit_cluster,stored value,22440,22440,0,0,0,0,43
+CosmicMuons,uclus_BIB0_score,unsplit_cluster,dimensionless,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_tbar,unsplit_cluster,ns,22440,2078,0,20362,0,0,43
+CosmicMuons,uclus_tbar_sigma,unsplit_cluster,ns,22440,2078,0,20362,0,0,43
+IDCosmic,runNumber,event,stored value,100907,100907,0,0,0,0,51
+IDCosmic,lumiBlock,event,stored value,100907,100907,0,0,0,0,51
+IDCosmic,eventNumber,event,stored value,100907,100907,0,0,0,0,51
+IDCosmic,BCID,event,stored value,100907,100907,0,0,0,0,51
+IDCosmic,jet_e,jet,GeV,6088,6088,0,0,0,0,51
+IDCosmic,jet_pt,jet,GeV,6088,6088,0,0,0,0,51
+IDCosmic,jet_eta,jet,dimensionless,6088,6088,0,0,0,0,51
+IDCosmic,jet_phi,jet,rad,6088,6088,0,0,0,0,51
+IDCosmic,jet_time_ATLAS,jet,ns,6088,6088,0,0,0,0,51
+IDCosmic,jet_time_e2,jet,ns,6088,6088,0,0,0,0,51
+IDCosmic,jet_time_res,jet,ns,6088,6088,0,0,0,0,51
+IDCosmic,jet_time_sigma,jet,ns,6088,6088,0,0,0,0,51
+IDCosmic,jet_time_spread_res,jet,ns,6088,589,0,5499,0,0,51
+IDCosmic,jet_time_spread_res_bessel,jet,ns,6088,589,0,5499,0,0,51
+IDCosmic,jet_time_spread,jet,ns,6088,6088,0,0,0,0,51
+IDCosmic,jet_time_ATLAS_chi2,jet,stored value,6088,589,0,5499,0,0,51
+IDCosmic,jet_time_res_chi2,jet,stored value,6088,589,0,5499,0,0,51
+IDCosmic,jet_time_e2_chi2,jet,stored value,6088,589,0,5499,0,0,51
+IDCosmic,jet_var_e,jet,stored value,6088,6088,0,0,0,0,51
+IDCosmic,jet_spread_e,jet,ns,6088,589,0,5499,254,0,51
+IDCosmic,jet_spread_e_bessel,jet,ns,6088,589,0,5499,5,413,51
+IDCosmic,jet_var_res,jet,stored value,6088,6088,0,0,0,0,51
+IDCosmic,jet_spread_res,jet,ns,6088,589,0,5499,0,0,51
+IDCosmic,jet_spread_res_bessel,jet,ns,6088,589,0,5499,0,0,51
+IDCosmic,jet_n_clusters,jet,stored value,6088,6088,0,0,0,0,51
+IDCosmic,jet_TileEnergyFrac,jet,dimensionless,6088,6088,0,0,0,0,51
+IDCosmic,jet_chi2ndf_SM,jet,stored value,6088,3561,0,2527,0,0,51
+IDCosmic,jet_chi2ndf_BIB,jet,stored value,6088,3561,0,2527,0,0,51
+IDCosmic,jet_BIB_direction,jet,stored value,6088,6088,0,0,0,0,51
+IDCosmic,jet_BIB_score,jet,dimensionless,6088,3561,0,2527,0,0,51
+IDCosmic,jet_chi2ndf_SM0,jet,stored value,6088,3561,0,2527,0,0,51
+IDCosmic,jet_chi2ndf_BIB0_pos,jet,stored value,6088,3561,0,2527,0,0,51
+IDCosmic,jet_chi2ndf_BIB0_neg,jet,stored value,6088,3561,0,2527,0,0,51
+IDCosmic,jet_BIB0_direction,jet,stored value,6088,6088,0,0,0,0,51
+IDCosmic,jet_BIB0_score,jet,dimensionless,6088,3561,0,2527,0,0,51
+IDCosmic,jet_tbar,jet,ns,6088,3561,0,2527,0,0,51
+IDCosmic,jet_tbar_sigma,jet,ns,6088,3561,0,2527,0,0,51
+IDCosmic,jet_cosmic_score,jet,dimensionless,6088,2807,0,3281,0,0,51
+IDCosmic,jet_cosmic_chi2ndf_coll,jet,stored value,6088,2807,0,3281,0,0,51
+IDCosmic,jet_cosmic_chi2ndf_down,jet,stored value,6088,2807,0,3281,0,0,51
+IDCosmic,jet_cosmic_chi2ndf_up,jet,stored value,6088,2807,0,3281,0,0,51
+IDCosmic,jet_cosmic_n_cells,jet,stored value,6088,6088,0,0,0,0,51
+IDCosmic,jet_uclus_BIB_score,jet,dimensionless,6088,3965,0,2123,0,0,51
+IDCosmic,jet_uclus_chi2ndf_SM,jet,stored value,6088,3965,0,2123,0,0,51
+IDCosmic,jet_uclus_chi2ndf_BIB,jet,stored value,6088,3965,0,2123,0,0,51
+IDCosmic,cluster_e,cluster,GeV,6717,6717,0,0,0,0,51
+IDCosmic,cluster_pt,cluster,GeV,6717,6717,0,0,0,0,51
+IDCosmic,cluster_eta,cluster,dimensionless,6717,6717,0,0,0,0,51
+IDCosmic,cluster_phi,cluster,rad,6717,6717,0,0,0,0,51
+IDCosmic,cluster_time_ATLAS,cluster,ns,6717,6717,0,0,0,0,51
+IDCosmic,cluster_time_e2,cluster,ns,6717,6717,0,0,0,0,51
+IDCosmic,cluster_time_res,cluster,ns,6717,6717,0,0,0,0,51
+IDCosmic,cluster_time_sigma,cluster,ns,6717,6717,0,0,0,0,51
+IDCosmic,cluster_var_e,cluster,stored value,6717,6717,0,0,0,0,51
+IDCosmic,cluster_spread_e,cluster,ns,6717,6717,0,0,0,12,51
+IDCosmic,cluster_spread_e_bessel,cluster,ns,6717,6717,0,0,0,2,51
+IDCosmic,cluster_var_res,cluster,stored value,6717,6717,0,0,0,0,51
+IDCosmic,cluster_spread_res,cluster,ns,6717,6717,0,0,0,14,51
+IDCosmic,cluster_spread_res_bessel,cluster,ns,6717,6717,0,0,0,4,51
+IDCosmic,cluster_time_ATLAS_chi2,cluster,stored value,6717,6717,0,0,0,0,51
+IDCosmic,cluster_time_res_chi2,cluster,stored value,6717,6717,0,0,0,0,51
+IDCosmic,cluster_n_cells,cluster,stored value,6717,6717,0,0,0,0,51
+IDCosmic,cluster_uclus_idx,cluster,stored value,6717,6717,0,0,0,0,51
+IDCosmic,cluster_uclus_BIB_score,cluster,dimensionless,6717,4417,0,2300,0,0,51
+IDCosmic,cell_x,cell,mm,27128,27128,0,0,0,0,51
+IDCosmic,cell_y,cell,mm,27128,27128,0,0,0,0,51
+IDCosmic,cell_z,cell,mm,27128,27128,0,0,0,0,51
+IDCosmic,cell_e,cell,GeV,27128,27128,0,0,0,0,51
+IDCosmic,cell_pt,cell,GeV,27128,27128,0,0,0,0,51
+IDCosmic,cell_eta,cell,dimensionless,27128,27128,0,0,0,0,51
+IDCosmic,cell_phi,cell,rad,27128,27128,0,0,0,0,51
+IDCosmic,cell_time,cell,ns,27128,27128,0,0,0,0,51
+IDCosmic,cell_time_sigma,cell,ns,27128,27128,0,0,0,0,51
+IDCosmic,cell_detreg,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_samreg,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_samlay,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_quality,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_dEta_jet,cell,dimensionless,27128,27128,0,0,0,0,51
+IDCosmic,cell_dPhi_jet,cell,rad,27128,27128,0,0,0,0,51
+IDCosmic,cell_dR_jet,cell,dimensionless,27128,27128,0,0,0,0,51
+IDCosmic,cell_noise,cell,GeV,27128,27128,0,0,0,0,51
+IDCosmic,cell_significance,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_geo_weight,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_deta,cell,dimensionless,27128,27128,0,0,0,0,51
+IDCosmic,cell_dphi,cell,rad,27128,27128,0,0,0,0,51
+IDCosmic,cell_dr,cell,dimensionless,27128,27128,0,0,0,27075,51
+IDCosmic,cell_dz,cell,mm,27128,27128,0,0,0,0,51
+IDCosmic,cell_volume,cell,stored value,27128,27128,0,0,0,0,51
+IDCosmic,cell_r,cell,mm,27128,27128,0,0,0,0,51
+IDCosmic,cell_gain,cell,stored value,27128,27128,0,0,29,0,51
+IDCosmic,uclus_e,unsplit_cluster,GeV,43769,43769,0,0,0,0,51
+IDCosmic,uclus_pt,unsplit_cluster,GeV,43769,43769,0,0,0,0,51
+IDCosmic,uclus_eta,unsplit_cluster,dimensionless,43769,43769,0,0,0,0,51
+IDCosmic,uclus_phi,unsplit_cluster,rad,43769,43769,0,0,0,0,51
+IDCosmic,uclus_n_cells,unsplit_cluster,stored value,43769,43769,0,0,0,0,51
+IDCosmic,uclus_chi2ndf_SM,unsplit_cluster,stored value,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_chi2ndf_BIB,unsplit_cluster,stored value,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_BIB_direction,unsplit_cluster,stored value,43769,43769,0,0,0,0,51
+IDCosmic,uclus_BIB_score,unsplit_cluster,dimensionless,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_chi2ndf_SM0,unsplit_cluster,stored value,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_chi2ndf_BIB0_pos,unsplit_cluster,stored value,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_chi2ndf_BIB0_neg,unsplit_cluster,stored value,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_BIB0_direction,unsplit_cluster,stored value,43769,43769,0,0,0,0,51
+IDCosmic,uclus_BIB0_score,unsplit_cluster,dimensionless,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_tbar,unsplit_cluster,ns,43769,6685,0,37084,0,0,51
+IDCosmic,uclus_tbar_sigma,unsplit_cluster,ns,43769,6685,0,37084,0,0,51
+Z + jets,runNumber,event,stored value,17156,17156,0,0,0,0,70
+Z + jets,lumiBlock,event,stored value,17156,17156,0,0,0,0,70
+Z + jets,eventNumber,event,stored value,17156,17156,0,0,0,0,70
+Z + jets,BCID,event,stored value,17156,17156,0,0,0,0,70
+Z + jets,jet_e,jet,GeV,105082,105082,0,0,0,0,70
+Z + jets,jet_pt,jet,GeV,105082,105082,0,0,0,0,70
+Z + jets,jet_eta,jet,dimensionless,105082,105082,0,0,0,0,70
+Z + jets,jet_phi,jet,rad,105082,105082,0,0,0,0,70
+Z + jets,jet_time_ATLAS,jet,ns,105082,105082,0,0,0,0,70
+Z + jets,jet_time_e2,jet,ns,105082,105082,0,0,0,0,70
+Z + jets,jet_time_res,jet,ns,105082,105082,0,0,0,0,70
+Z + jets,jet_time_sigma,jet,ns,105082,105082,0,0,0,0,70
+Z + jets,jet_time_spread_res,jet,ns,105082,57982,0,47100,0,0,70
+Z + jets,jet_time_spread_res_bessel,jet,ns,105082,57982,0,47100,0,0,70
+Z + jets,jet_time_spread,jet,ns,105082,105082,0,0,0,0,70
+Z + jets,jet_time_ATLAS_chi2,jet,stored value,105082,57982,0,47100,0,0,70
+Z + jets,jet_time_res_chi2,jet,stored value,105082,57982,0,47100,0,0,70
+Z + jets,jet_time_e2_chi2,jet,stored value,105082,57982,0,47100,0,0,70
+Z + jets,jet_var_e,jet,stored value,105082,105082,0,0,0,0,70
+Z + jets,jet_spread_e,jet,ns,105082,57982,0,47100,970,26,70
+Z + jets,jet_spread_e_bessel,jet,ns,105082,57982,0,47100,2,34165,70
+Z + jets,jet_var_res,jet,stored value,105082,105082,0,0,0,0,70
+Z + jets,jet_spread_res,jet,ns,105082,57982,0,47100,0,0,70
+Z + jets,jet_spread_res_bessel,jet,ns,105082,57982,0,47100,0,0,70
+Z + jets,jet_n_clusters,jet,stored value,105082,105082,0,0,0,0,70
+Z + jets,jet_TileEnergyFrac,jet,dimensionless,105082,105082,0,0,0,0,70
+Z + jets,cluster_e,cluster,GeV,252063,252063,0,0,0,0,70
+Z + jets,cluster_pt,cluster,GeV,252063,252063,0,0,0,0,70
+Z + jets,cluster_eta,cluster,dimensionless,252063,252063,0,0,0,0,70
+Z + jets,cluster_phi,cluster,rad,252063,252063,0,0,0,0,70
+Z + jets,cluster_time_ATLAS,cluster,ns,252063,252063,0,0,0,0,70
+Z + jets,cluster_time_e2,cluster,ns,252063,252063,0,0,0,0,70
+Z + jets,cluster_time_res,cluster,ns,252063,252063,0,0,0,0,70
+Z + jets,cluster_time_sigma,cluster,ns,252063,252063,0,0,0,0,70
+Z + jets,cluster_var_e,cluster,stored value,252063,252063,0,0,0,0,70
+Z + jets,cluster_spread_e,cluster,ns,252063,252063,0,0,0,5865,70
+Z + jets,cluster_spread_e_bessel,cluster,ns,252063,252063,0,0,0,2743,70
+Z + jets,cluster_var_res,cluster,stored value,252063,252063,0,0,0,0,70
+Z + jets,cluster_spread_res,cluster,ns,252063,252063,0,0,0,6262,70
+Z + jets,cluster_spread_res_bessel,cluster,ns,252063,252063,0,0,0,3227,70
+Z + jets,cluster_time_ATLAS_chi2,cluster,stored value,252063,252063,0,0,0,0,70
+Z + jets,cluster_time_res_chi2,cluster,stored value,252063,252063,0,0,0,0,70
+Z + jets,cluster_n_cells,cluster,stored value,252063,252063,0,0,0,0,70
+Z + jets,cell_x,cell,mm,1664174,1664174,0,0,0,0,70
+Z + jets,cell_y,cell,mm,1664174,1664174,0,0,0,0,70
+Z + jets,cell_z,cell,mm,1664174,1664174,0,0,0,0,70
+Z + jets,cell_e,cell,GeV,1664174,1664174,0,0,0,0,70
+Z + jets,cell_pt,cell,GeV,1664174,1664174,0,0,0,0,70
+Z + jets,cell_eta,cell,dimensionless,1664174,1664174,0,0,0,0,70
+Z + jets,cell_phi,cell,rad,1664174,1664174,0,0,0,0,70
+Z + jets,cell_time,cell,ns,1664174,1664174,0,0,1,4,70
+Z + jets,cell_time_sigma,cell,ns,1664174,1664174,0,0,0,0,70
+Z + jets,cell_detreg,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_samreg,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_samlay,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_quality,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_dEta_jet,cell,dimensionless,1664174,1664174,0,0,0,0,70
+Z + jets,cell_dPhi_jet,cell,rad,1664174,1664174,0,0,0,0,70
+Z + jets,cell_dR_jet,cell,dimensionless,1664174,1664174,0,0,0,0,70
+Z + jets,cell_noise,cell,GeV,1664174,1664174,0,0,0,0,70
+Z + jets,cell_significance,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_geo_weight,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_deta,cell,dimensionless,1664174,1664174,0,0,0,0,70
+Z + jets,cell_dphi,cell,rad,1664174,1664174,0,0,0,0,70
+Z + jets,cell_dr,cell,dimensionless,1664174,1664174,0,0,0,673158,70
+Z + jets,cell_dz,cell,mm,1664174,1664174,0,0,0,0,70
+Z + jets,cell_volume,cell,stored value,1664174,1664174,0,0,0,0,70
+Z + jets,cell_r,cell,mm,1664174,1664174,0,0,0,0,70
+Z + jets,cell_gain,cell,stored value,1664174,1664174,0,0,1294,0,70
